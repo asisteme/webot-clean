@@ -152,9 +152,6 @@ importers:
       '@remix-run/cloudflare-pages':
         specifier: ^2.15.2
         version: 2.16.3(@cloudflare/workers-types@4.20250327.0)(typescript@5.8.2)
-      '@remix-run/express':
-        specifier: ^2.17.0
-        version: 2.17.0(express@4.21.2)(typescript@5.8.2)
       '@remix-run/node':
         specifier: ^2.15.2
         version: 2.16.3(typescript@5.8.2)
@@ -218,9 +215,6 @@ importers:
       electron-updater:
         specifier: ^6.3.9
         version: 6.6.2
-      express:
-        specifier: '4'
-        version: 4.21.2
       file-saver:
         specifier: ^2.0.5
         version: 2.0.5
@@ -423,9 +417,6 @@ importers:
       eslint-plugin-prettier:
         specifier: ^5.2.6
         version: 5.2.6(eslint-config-prettier@10.1.1(eslint@9.23.0(jiti@1.21.7)))(eslint@9.23.0(jiti@1.21.7))(prettier@3.5.3)
-      esm-module-alias:
-        specifier: ^2.2.1
-        version: 2.2.1
       fast-glob:
         specifier: ^3.3.2
         version: 3.3.3
@@ -2756,27 +2747,8 @@ packages:
       typescript:
         optional: true
 
-  '@remix-run/express@2.17.0':
-    resolution: {integrity: sha512-VUNpdrX3WSLPOkRBbsTQao5Vu/xdKcB8AY+44pAyC7iW5iIKHDb6EYlDvpbMLcMNh9ErYGhpPtshaBiBTMvjiw==}
-    engines: {node: '>=18.0.0'}
-    peerDependencies:
-      express: ^4.20.0
-      typescript: ^5.1.0
-    peerDependenciesMeta:
-      typescript:
-        optional: true
-
   '@remix-run/node@2.16.3':
     resolution: {integrity: sha512-6FLMNPUwVk/XMZs83li5LvXz0UGG1MXE+6p6rIh29COFASOPEy8tlhu5OSnkMWlGrnaGfjejlSr3lWmdiE864Q==}
-    engines: {node: '>=18.0.0'}
-    peerDependencies:
-      typescript: ^5.1.0
-    peerDependenciesMeta:
-      typescript:
-        optional: true
-
-  '@remix-run/node@2.17.0':
-    resolution: {integrity: sha512-ISy3N4peKB+Fo8ddh+mU6ki3HzQqLXwJxUrAtqxYxrBDM4Pwc7EvISrcQ4QasB6ORBknJeEZSBu69WDRhGzrjA==}
     engines: {node: '>=18.0.0'}
     peerDependencies:
       typescript: ^5.1.0
@@ -4685,9 +4657,6 @@ packages:
     peerDependenciesMeta:
       jiti:
         optional: true
-
-  esm-module-alias@2.2.1:
-    resolution: {integrity: sha512-CmxoWJb4ShzOQEHc5MBIgp7BUYSiyZkvUzGtJxQlCUZhLXJ/teO7LSyZa9gzPpM5HOarj14GW4DxRuTuCliV1w==}
 
   espree@10.3.0:
     resolution: {integrity: sha512-0QYC8b24HWY8zjRnDTL6RiHfDbAWn63qb4LMj1Z4b076A4une81+z03Kg7l7mn/48PUTqoLptSXez8oknU8Clg==}
@@ -10636,28 +10605,9 @@ snapshots:
     optionalDependencies:
       typescript: 5.8.2
 
-  '@remix-run/express@2.17.0(express@4.21.2)(typescript@5.8.2)':
-    dependencies:
-      '@remix-run/node': 2.17.0(typescript@5.8.2)
-      express: 4.21.2
-    optionalDependencies:
-      typescript: 5.8.2
-
   '@remix-run/node@2.16.3(typescript@5.8.2)':
     dependencies:
       '@remix-run/server-runtime': 2.16.3(typescript@5.8.2)
-      '@remix-run/web-fetch': 4.4.2
-      '@web3-storage/multipart-parser': 1.0.0
-      cookie-signature: 1.2.2
-      source-map-support: 0.5.21
-      stream-slice: 0.1.2
-      undici: 6.21.2
-    optionalDependencies:
-      typescript: 5.8.2
-
-  '@remix-run/node@2.17.0(typescript@5.8.2)':
-    dependencies:
-      '@remix-run/server-runtime': 2.17.0(typescript@5.8.2)
       '@remix-run/web-fetch': 4.4.2
       '@web3-storage/multipart-parser': 1.0.0
       cookie-signature: 1.2.2
@@ -13157,8 +13107,6 @@ snapshots:
       jiti: 1.21.7
     transitivePeerDependencies:
       - supports-color
-
-  esm-module-alias@2.2.1: {}
 
   espree@10.3.0:
     dependencies:
